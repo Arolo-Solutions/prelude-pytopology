@@ -1,0 +1,466 @@
+{
+  "body": {
+    "algorithm": {
+      "id": 0,
+      "link-attributes": "legacy",
+      "native-metric": "igp"
+    },
+    "computation": "dynamic",
+    "computed-at": "2026-01-01T14:15:41.239455441Z",
+    "cost": {
+      "delay": 850,
+      "hops": 5,
+      "igp": 50,
+      "te": 70
+    },
+    "dataplane": "ip",
+    "destination": {
+      "name": "PE3",
+      "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0010",
+      "prefix": "198.51.100.10/32",
+      "router-id": "198.51.100.10"
+    },
+    "duration-us": 144,
+    "metric": "igp",
+    "paths": [
+      {
+        "cost": {
+          "delay": 850,
+          "hops": 5,
+          "igp": 50,
+          "te": 70
+        },
+        "hops": [
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 100,
+              "igp": 10,
+              "te": 10
+            },
+            "domain": "100",
+            "index": 0,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0005[1:3/IPv4/isis-l1]",
+              "local-address": "198.19.0.30",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "198.19.0.31",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "PE1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 200,
+              "igp": 20,
+              "te": 20
+            },
+            "domain": "100",
+            "index": 1,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0001[1:3/IPv4/isis-l2]",
+              "local-address": "198.19.0.12",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "198.19.0.13",
+              "scope": "isis-l2"
+            },
+            "name": "AG1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 400,
+              "igp": 30,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 2,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0003[2:1/IPv4/isis-l2]",
+              "local-address": "198.19.0.6",
+              "metric": {
+                "delay": 200,
+                "igp": 10,
+                "te": 30
+              },
+              "remote-address": "198.19.0.7",
+              "scope": "isis-l2"
+            },
+            "name": "P1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 550,
+              "igp": 40,
+              "te": 60
+            },
+            "domain": "100",
+            "index": 3,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0003-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0009[4:1/IPv4/isis-l2]",
+              "local-address": "198.19.0.17",
+              "metric": {
+                "delay": 150,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "198.19.0.16",
+              "scope": "isis-l2"
+            },
+            "name": "P3",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0003",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 850,
+              "igp": 50,
+              "te": 70
+            },
+            "domain": "100",
+            "index": 4,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0009-01[4:0/IPv4/isis-l1]",
+              "local-address": "203.0.113.254",
+              "metric": {
+                "delay": 300,
+                "igp": 10,
+                "te": 10
+              },
+              "scope": "isis-l1:49.0002"
+            },
+            "name": "AG3",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0010",
+              "prefix": "198.51.100.10/32",
+              "type": "intra"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 850,
+              "igp": 50,
+              "te": 70
+            },
+            "domain": "100",
+            "index": 5,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009-01-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0010[0:3/IPv4/isis-l1]",
+              "metric": {
+                "delay": 0,
+                "igp": 0,
+                "te": 0
+              },
+              "scope": "isis-l1:49.0002"
+            },
+            "name": "LAN1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009-01",
+            "pseudonode": true
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 850,
+              "igp": 50,
+              "te": 70
+            },
+            "domain": "100",
+            "index": 6,
+            "name": "PE3",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0010",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0010",
+              "prefix": "198.51.100.10/32",
+              "type": "intra"
+            }
+          }
+        ]
+      },
+      {
+        "cost": {
+          "delay": 1150,
+          "hops": 5,
+          "igp": 50,
+          "te": 50
+        },
+        "hops": [
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 100,
+              "igp": 10,
+              "te": 10
+            },
+            "domain": "100",
+            "index": 0,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0006[2:3/IPv4/isis-l1]",
+              "local-address": "198.19.0.32",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "198.19.0.33",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "PE1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0006",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 200,
+              "igp": 20,
+              "te": 20
+            },
+            "domain": "100",
+            "index": 1,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0002[1:4/IPv4/isis-l2]",
+              "local-address": "198.19.0.14",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "198.19.0.15",
+              "scope": "isis-l2"
+            },
+            "name": "AG2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 700,
+              "igp": 30,
+              "te": 30
+            },
+            "domain": "100",
+            "index": 2,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0002-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0004[2:1/IPv4/isis-l2]",
+              "local-address": "198.19.0.4",
+              "metric": {
+                "delay": 500,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "198.19.0.5",
+              "scope": "isis-l2"
+            },
+            "name": "P2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0002",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 850,
+              "igp": 40,
+              "te": 40
+            },
+            "domain": "100",
+            "index": 3,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0004-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0009[3:2/IPv4/isis-l2]",
+              "local-address": "198.19.0.19",
+              "metric": {
+                "delay": 150,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "198.19.0.18",
+              "scope": "isis-l2"
+            },
+            "name": "P4",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0004",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "prefix": "198.51.100.10/32",
+              "type": "leaked"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 1150,
+              "igp": 50,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 4,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0009-01[4:0/IPv4/isis-l1]",
+              "local-address": "203.0.113.254",
+              "metric": {
+                "delay": 300,
+                "igp": 10,
+                "te": 10
+              },
+              "scope": "isis-l1:49.0002"
+            },
+            "name": "AG3",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0010",
+              "prefix": "198.51.100.10/32",
+              "type": "intra"
+            }
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 1150,
+              "igp": 50,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 5,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009-01-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0010[0:3/IPv4/isis-l1]",
+              "metric": {
+                "delay": 0,
+                "igp": 0,
+                "te": 0
+              },
+              "scope": "isis-l1:49.0002"
+            },
+            "name": "LAN1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0009-01",
+            "pseudonode": true
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 1150,
+              "igp": 50,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 6,
+            "name": "PE3",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0010",
+            "pseudonode": false,
+            "route": {
+              "advertiser": "ASN:64500/BGPLS:100/IGP:0000.0000.0010",
+              "prefix": "198.51.100.10/32",
+              "type": "intra"
+            }
+          }
+        ]
+      }
+    ],
+    "scopes-crossed": [
+      "isis-l1:49.0001",
+      "isis-l2",
+      "isis-l1:49.0002"
+    ],
+    "source": {
+      "name": "PE1",
+      "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+      "router-id": "198.51.100.7"
+    },
+    "status": "ok",
+    "topology": {
+      "domain": "100",
+      "domains": [
+        {
+          "domain": "100",
+          "version": 204
+        }
+      ],
+      "version": 204
+    },
+    "warnings": []
+  },
+  "method": "post",
+  "name": "ip-ecmp",
+  "path": "/api/path-computation",
+  "status": 200
+}

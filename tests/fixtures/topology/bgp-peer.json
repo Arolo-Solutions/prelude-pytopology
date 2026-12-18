@@ -1,0 +1,22 @@
+{
+	"id": 1,
+	"created_at": "2026-01-01T14:16:27.662800123Z",
+	"updated_at": "2026-01-01T14:16:27.662800123Z",
+	"name": "p",
+	"description": "",
+	"enabled": true,
+	"peer-address": "2001:db8::1",
+	"peer-port": 179,
+	"user-peer-as": "1.0",
+	"peer-as": 65536,
+	"auth-type": "md5",
+	"hold-time": 90,
+	"keepalive-time": 30,
+	"connect-retry": 30,
+	"state": "established",
+	"last-state-change": "2026-01-01T14:16:27.662800123Z",
+	"last-error": "",
+	"messages-received": 5,
+	"messages-sent": 0,
+	"updates-received": 0
+}

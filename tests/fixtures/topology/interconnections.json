@@ -1,0 +1,894 @@
+{
+	"version": 1,
+	"domains": [
+		{
+			"domain": "100",
+			"version": 205,
+			"asns": [
+				64500
+			],
+			"connected-set": "100"
+		},
+		{
+			"domain": "200",
+			"version": 41,
+			"asns": [
+				64500
+			],
+			"connected-set": "100"
+		},
+		{
+			"domain": "300",
+			"version": 25,
+			"asns": [
+				64510
+			],
+			"connected-set": "100"
+		}
+	],
+	"connected-sets": [
+		{
+			"id": "100",
+			"domains": [
+				"100",
+				"200",
+				"300"
+			]
+		}
+	],
+	"border-nodes": [
+		{
+			"id": "198.51.100.13",
+			"te-router-id": "198.51.100.13",
+			"name": "BR1",
+			"connected-set": "100",
+			"border-domains": [
+				{
+					"domain": "100",
+					"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0013",
+					"safe-id": "ASN_64500_BGPLS_100_IGP_0000_0000_0013",
+					"name": "BR1",
+					"scopes": [
+						"isis-l2"
+					]
+				},
+				{
+					"domain": "200",
+					"node-key": "ASN:64500/BGPLS:200/IGP:0000.0000.0101",
+					"safe-id": "ASN_64500_BGPLS_200_IGP_0000_0000_0101",
+					"name": "BR1",
+					"scopes": [
+						"isis-l2"
+					]
+				}
+			]
+		}
+	],
+	"inter-as-links": [
+		{
+			"key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1001:2001/203.0.113.2/203.0.113.3/BGPLS:0]",
+			"safe-id": "EPE_ASN_64500_BGP_198_51_100_12-_ASN_64510_BGP_198_51_100_201_1001_2001_203_0_113_2_203_0_113_3_BGPLS_0_-a858665e",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"remote-asn": 64510,
+			"remote-bgp-router-id": "198.51.100.201",
+			"link-local-id": 1001,
+			"link-remote-id": 2001,
+			"address-family": "IPv4",
+			"local-address": "203.0.113.2",
+			"remote-address": "203.0.113.3",
+			"local": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2001:1001/203.0.113.3/203.0.113.2/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 1000
+			},
+			"delay": {
+				"min": 1000,
+				"max": 1010,
+				"average": 1010,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"peer-node-sid": {
+				"sid": 60240,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"peer-adj-sid": {
+				"sid": 60241,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:bb00:c:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1001:2001/2001:db8:e9e:1::1/2001:db8:e9e:1::2/BGPLS:0]",
+			"safe-id": "EPE_ASN_64500_BGP_198_51_100_12-_ASN_64510_BGP_198_51_100_201_1001_2001_2001_db8_e9e_1__1_2001_db8_e9e_1__2_BGPLS_0_-ed206e78",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"remote-asn": 64510,
+			"remote-bgp-router-id": "198.51.100.201",
+			"link-local-id": 1001,
+			"link-remote-id": 2001,
+			"address-family": "IPv6",
+			"local-address": "2001:db8:e9e:1::1",
+			"remote-address": "2001:db8:e9e:1::2",
+			"local": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2001:1001/2001:db8:e9e:1::2/2001:db8:e9e:1::1/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 1000
+			},
+			"delay": {
+				"min": 1000,
+				"max": 1010,
+				"average": 1010,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:bb00:c:ef01::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:bb00:c:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1002:2002/203.0.113.4/203.0.113.5/BGPLS:0]",
+			"safe-id": "EPE_ASN_64500_BGP_198_51_100_12-_ASN_64510_BGP_198_51_100_201_1002_2002_203_0_113_4_203_0_113_5_BGPLS_0_-ff2ca9e8",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"remote-asn": 64510,
+			"remote-bgp-router-id": "198.51.100.201",
+			"link-local-id": 1002,
+			"link-remote-id": 2002,
+			"address-family": "IPv4",
+			"local-address": "203.0.113.4",
+			"remote-address": "203.0.113.5",
+			"local": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2002:1002/203.0.113.5/203.0.113.4/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 20,
+				"delay": 1500
+			},
+			"delay": {
+				"min": 1500,
+				"max": 1510,
+				"average": 1510,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"srlgs": [
+				300
+			],
+			"peer-node-sid": {
+				"sid": 60240,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"peer-adj-sid": {
+				"sid": 60242,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:bb00:c:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1002:2002/2001:db8:e9e:2::1/2001:db8:e9e:2::2/BGPLS:0]",
+			"safe-id": "EPE_ASN_64500_BGP_198_51_100_12-_ASN_64510_BGP_198_51_100_201_1002_2002_2001_db8_e9e_2__1_2001_db8_e9e_2__2_BGPLS_0_-aa1f214e",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"remote-asn": 64510,
+			"remote-bgp-router-id": "198.51.100.201",
+			"link-local-id": 1002,
+			"link-remote-id": 2002,
+			"address-family": "IPv6",
+			"local-address": "2001:db8:e9e:2::1",
+			"remote-address": "2001:db8:e9e:2::2",
+			"local": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2002:1002/2001:db8:e9e:2::2/2001:db8:e9e:2::1/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 20,
+				"delay": 1500
+			},
+			"delay": {
+				"min": 1500,
+				"max": 1510,
+				"average": 1510,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"srlgs": [
+				300
+			],
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:bb00:c:ef02::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:bb00:c:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2001:1001/203.0.113.3/203.0.113.2/BGPLS:0]",
+			"safe-id": "EPE_ASN_64510_BGP_198_51_100_201-_ASN_64500_BGP_198_51_100_12_2001_1001_203_0_113_3_203_0_113_2_BGPLS_0_-8669f822",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64510,
+			"local-bgp-router-id": "198.51.100.201",
+			"remote-asn": 64500,
+			"remote-bgp-router-id": "198.51.100.12",
+			"link-local-id": 2001,
+			"link-remote-id": 1001,
+			"address-family": "IPv4",
+			"local-address": "203.0.113.3",
+			"remote-address": "203.0.113.2",
+			"local": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1001:2001/203.0.113.2/203.0.113.3/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 1000
+			},
+			"delay": {
+				"min": 1000,
+				"max": 1010,
+				"average": 1010,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"peer-node-sid": {
+				"sid": 64020,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"peer-adj-sid": {
+				"sid": 64021,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:cc00:c9:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2001:1001/2001:db8:e9e:1::2/2001:db8:e9e:1::1/BGPLS:0]",
+			"safe-id": "EPE_ASN_64510_BGP_198_51_100_201-_ASN_64500_BGP_198_51_100_12_2001_1001_2001_db8_e9e_1__2_2001_db8_e9e_1__1_BGPLS_0_-70a753a4",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64510,
+			"local-bgp-router-id": "198.51.100.201",
+			"remote-asn": 64500,
+			"remote-bgp-router-id": "198.51.100.12",
+			"link-local-id": 2001,
+			"link-remote-id": 1001,
+			"address-family": "IPv6",
+			"local-address": "2001:db8:e9e:1::2",
+			"remote-address": "2001:db8:e9e:1::1",
+			"local": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1001:2001/2001:db8:e9e:1::1/2001:db8:e9e:1::2/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 1000
+			},
+			"delay": {
+				"min": 1000,
+				"max": 1010,
+				"average": 1010,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:c9:ef01::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:cc00:c9:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2002:1002/203.0.113.5/203.0.113.4/BGPLS:0]",
+			"safe-id": "EPE_ASN_64510_BGP_198_51_100_201-_ASN_64500_BGP_198_51_100_12_2002_1002_203_0_113_5_203_0_113_4_BGPLS_0_-698b3a74",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64510,
+			"local-bgp-router-id": "198.51.100.201",
+			"remote-asn": 64500,
+			"remote-bgp-router-id": "198.51.100.12",
+			"link-local-id": 2002,
+			"link-remote-id": 1002,
+			"address-family": "IPv4",
+			"local-address": "203.0.113.5",
+			"remote-address": "203.0.113.4",
+			"local": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1002:2002/203.0.113.4/203.0.113.5/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 20,
+				"delay": 1500
+			},
+			"delay": {
+				"min": 1500,
+				"max": 1510,
+				"average": 1510,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"srlgs": [
+				300
+			],
+			"peer-node-sid": {
+				"sid": 64020,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"peer-adj-sid": {
+				"sid": 64022,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:cc00:c9:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64510/BGP:198.51.100.201->ASN:64500/BGP:198.51.100.12[2002:1002/2001:db8:e9e:2::2/2001:db8:e9e:2::1/BGPLS:0]",
+			"safe-id": "EPE_ASN_64510_BGP_198_51_100_201-_ASN_64500_BGP_198_51_100_12_2002_1002_2001_db8_e9e_2__2_2001_db8_e9e_2__1_BGPLS_0_-1ed30686",
+			"kind": "inter-as",
+			"instance-id": 0,
+			"local-asn": 64510,
+			"local-bgp-router-id": "198.51.100.201",
+			"remote-asn": 64500,
+			"remote-bgp-router-id": "198.51.100.12",
+			"link-local-id": 2002,
+			"link-remote-id": 1002,
+			"address-family": "IPv6",
+			"local-address": "2001:db8:e9e:2::2",
+			"remote-address": "2001:db8:e9e:2::1",
+			"local": {
+				"domain": "300",
+				"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+				"name": "ASBR2",
+				"matched-by": "te-router-id"
+			},
+			"remote": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"reverse-key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64510/BGP:198.51.100.201[1002:2002/2001:db8:e9e:2::1/2001:db8:e9e:2::2/BGPLS:0]",
+			"metric": {
+				"igp": 10,
+				"te": 20,
+				"delay": 1500
+			},
+			"delay": {
+				"min": 1500,
+				"max": 1510,
+				"average": 1510,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"srlgs": [
+				300
+			],
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:c9:ef02::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:cc00:c9:ef00::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		}
+	],
+	"exit-links": [
+		{
+			"key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64497/BGP:192.0.2.1[1003:2003/203.0.113.6/203.0.113.7/BGPLS:0]",
+			"safe-id": "EPE_ASN_64500_BGP_198_51_100_12-_ASN_64497_BGP_192_0_2_1_1003_2003_203_0_113_6_203_0_113_7_BGPLS_0_-b28486c7",
+			"kind": "exit",
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"remote-asn": 64497,
+			"remote-bgp-router-id": "192.0.2.1",
+			"link-local-id": 1003,
+			"link-remote-id": 2003,
+			"address-family": "IPv4",
+			"local-address": "203.0.113.6",
+			"remote-address": "203.0.113.7",
+			"local": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 2000
+			},
+			"delay": {
+				"min": 2000,
+				"max": 2010,
+				"average": 2010,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"peer-node-sid": {
+				"sid": 60243,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"peer-adj-sid": {
+				"sid": 60244,
+				"value": true,
+				"local": true,
+				"backup": false,
+				"persistent": false,
+				"weight": 0
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:bb00:c:ef03::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"key": "EPE:ASN:64500/BGP:198.51.100.12->ASN:64497/BGP:192.0.2.1[1003:2003/2001:db8:e9e:3::1/2001:db8:e9e:3::2/BGPLS:0]",
+			"safe-id": "EPE_ASN_64500_BGP_198_51_100_12-_ASN_64497_BGP_192_0_2_1_1003_2003_2001_db8_e9e_3__1_2001_db8_e9e_3__2_BGPLS_0_-2bcee299",
+			"kind": "exit",
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"remote-asn": 64497,
+			"remote-bgp-router-id": "192.0.2.1",
+			"link-local-id": 1003,
+			"link-remote-id": 2003,
+			"address-family": "IPv6",
+			"local-address": "2001:db8:e9e:3::1",
+			"remote-address": "2001:db8:e9e:3::2",
+			"local": {
+				"domain": "100",
+				"node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0012",
+				"name": "ASBR1",
+				"matched-by": "te-router-id"
+			},
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 2000
+			},
+			"delay": {
+				"min": 2000,
+				"max": 2010,
+				"average": 2010,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth"
+			],
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:bb00:c:ef04::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"srv6-peer-node-sids": [
+				"fcbb:bb00:c:ef03::"
+			],
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		}
+	],
+	"unresolved-links": [],
+	"conflicts": [],
+	"srv6-peer-node-sids": [
+		{
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"sid": "fcbb:bb00:c:ef00::",
+			"endpoint-behavior": 57,
+			"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+			"algorithm": 0,
+			"flags": 0,
+			"sid-structure": {
+				"local-block": 32,
+				"local-node": 16,
+				"local-func": 16,
+				"local-arg": 64
+			},
+			"peer-flags": 0,
+			"backup": false,
+			"set": false,
+			"persistent": false,
+			"weight": 0,
+			"peer-asn": 64510,
+			"peer-bgp-router-id": "198.51.100.201",
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"instance-id": 0,
+			"local-asn": 64500,
+			"local-bgp-router-id": "198.51.100.12",
+			"sid": "fcbb:bb00:c:ef03::",
+			"endpoint-behavior": 57,
+			"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+			"algorithm": 0,
+			"flags": 0,
+			"sid-structure": {
+				"local-block": 32,
+				"local-node": 16,
+				"local-func": 16,
+				"local-arg": 64
+			},
+			"peer-flags": 0,
+			"backup": false,
+			"set": false,
+			"persistent": false,
+			"weight": 0,
+			"peer-asn": 64497,
+			"peer-bgp-router-id": "192.0.2.1",
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		},
+		{
+			"instance-id": 0,
+			"local-asn": 64510,
+			"local-bgp-router-id": "198.51.100.201",
+			"sid": "fcbb:cc00:c9:ef00::",
+			"endpoint-behavior": 57,
+			"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+			"algorithm": 0,
+			"flags": 0,
+			"sid-structure": {
+				"local-block": 32,
+				"local-node": 16,
+				"local-func": 16,
+				"local-arg": 64
+			},
+			"peer-flags": 0,
+			"backup": false,
+			"set": false,
+			"persistent": false,
+			"weight": 0,
+			"peer-asn": 64500,
+			"peer-bgp-router-id": "198.51.100.12",
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z"
+		}
+	]
+}

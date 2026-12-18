@@ -1,0 +1,30 @@
+{
+  "body": {
+    "code": "destination-unreachable",
+    "detail": "segment 0 (processed at PE1): PE1 has no route towards 198.51.100.1/32",
+    "details": {
+      "node": {
+        "domain": "100",
+        "name": "PE1",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+        "router-id": "198.51.100.7"
+      },
+      "pointer": "#/segment-list/0",
+      "position": 0,
+      "processed-at": {
+        "domain": "100",
+        "name": "PE1",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+        "router-id": "198.51.100.7"
+      }
+    },
+    "instance": "/api/path-computation",
+    "status": 422,
+    "title": "Destination unreachable",
+    "type": "urn:gweb:problem:destination-unreachable"
+  },
+  "method": "post",
+  "name": "explicit-srmpls-labels",
+  "path": "/api/path-computation",
+  "status": 422
+}

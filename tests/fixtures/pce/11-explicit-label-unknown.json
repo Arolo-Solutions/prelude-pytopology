@@ -1,0 +1,25 @@
+{
+  "body": {
+    "code": "sid-unknown",
+    "detail": "label 999999 (entry 0) matches no SID at PE1",
+    "details": {
+      "label": 999999,
+      "pointer": "#/segment-list/0",
+      "position": 0,
+      "processed-at": {
+        "domain": "100",
+        "name": "PE1",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+        "router-id": "198.51.100.7"
+      }
+    },
+    "instance": "/api/path-computation",
+    "status": 422,
+    "title": "Sid unknown",
+    "type": "urn:gweb:problem:sid-unknown"
+  },
+  "method": "post",
+  "name": "explicit-label-unknown",
+  "path": "/api/path-computation",
+  "status": 422
+}

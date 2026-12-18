@@ -1,0 +1,197 @@
+{
+  "body": {
+    "calls": [
+      {
+        "at": "2026-01-01T14:15:41.293287881Z",
+        "caller": "admin (token test)",
+        "error": {
+          "code": "custom-algorithm-error",
+          "message": "ctx.fail: no candidate within 1 hops"
+        },
+        "request": {
+          "dataplane": "srv6",
+          "destination": "PE2",
+          "options": {
+            "atomic-path": true,
+            "max-ecmp-paths": 8,
+            "max-segments": 0
+          },
+          "parameters": {
+            "avoid": [],
+            "candidates": 8,
+            "max-hops": 1,
+            "sid-algorithm": 0
+          },
+          "source": "PE1"
+        },
+        "status": "failed",
+        "time": {
+          "atomic-path": {
+            "ms": 0.848,
+            "start-ms": 0.308
+          },
+          "global-ms": 1.164,
+          "sid-list": null
+        },
+        "warnings": []
+      },
+      {
+        "at": "2026-01-01T14:15:41.292678131Z",
+        "caller": "admin (token test)",
+        "error": {
+          "code": "invalid-parameter",
+          "message": "max-hops must be at least 1"
+        },
+        "request": {
+          "dataplane": "srv6",
+          "destination": "PE2",
+          "options": {
+            "atomic-path": true,
+            "max-ecmp-paths": 8,
+            "max-segments": 0
+          },
+          "parameters": {
+            "max-hops": 0
+          },
+          "source": "PE1"
+        },
+        "status": "failed",
+        "time": {
+          "atomic-path": null,
+          "global-ms": 0.183,
+          "sid-list": null
+        },
+        "warnings": []
+      },
+      {
+        "at": "2026-01-01T14:15:41.290011459Z",
+        "caller": "admin (token test)",
+        "request": {
+          "dataplane": "srv6",
+          "destination": "PE2",
+          "options": {
+            "atomic-path": true,
+            "max-ecmp-paths": 8,
+            "max-segments": 0
+          },
+          "parameters": {
+            "avoid": [
+              "AG2"
+            ],
+            "candidates": 8,
+            "max-hops": 8,
+            "sid-algorithm": 0
+          },
+          "source": "PE1"
+        },
+        "result": {
+          "carriers": [
+            "fcbb:bb00:5:8::"
+          ],
+          "cost": {
+            "delay": 200,
+            "igp": 20,
+            "te": 20
+          },
+          "hops": 2,
+          "segments": 2
+        },
+        "status": "ok",
+        "time": {
+          "atomic-path": {
+            "ms": 1.148,
+            "start-ms": 0.477
+          },
+          "global-ms": 1.78,
+          "sid-list": null
+        },
+        "warnings": [
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied"
+        ]
+      },
+      {
+        "at": "2026-01-01T14:15:41.259098089Z",
+        "caller": "admin (token test)",
+        "request": {
+          "dataplane": "sr-mpls",
+          "destination": "PE2",
+          "options": {
+            "atomic-path": true,
+            "max-ecmp-paths": 8,
+            "max-segments": 0
+          },
+          "parameters": {
+            "avoid": [
+              "AG2"
+            ],
+            "candidates": 8,
+            "max-hops": 8,
+            "sid-algorithm": 0
+          },
+          "source": "PE1"
+        },
+        "result": {
+          "cost": {
+            "delay": 200,
+            "igp": 20,
+            "te": 20
+          },
+          "hops": 2,
+          "labels": [
+            16005,
+            16008
+          ],
+          "segments": 2
+        },
+        "status": "ok",
+        "time": {
+          "atomic-path": {
+            "ms": 1.647,
+            "start-ms": 27.596
+          },
+          "global-ms": 29.581,
+          "sid-list": null
+        },
+        "warnings": [
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied",
+          "custom:avoid-applied"
+        ]
+      }
+    ],
+    "monitor": true,
+    "name": "watched",
+    "run-time": {
+      "atomic-path": {
+        "avg-ms": 1.214,
+        "calls": 3,
+        "max-ms": 1.647,
+        "min-ms": 0.848
+      },
+      "calls": 4,
+      "global": {
+        "avg-ms": 8.177,
+        "max-ms": 29.581,
+        "min-ms": 0.183
+      },
+      "sid-list": null,
+      "since": "2026-01-01T14:15:41.25316651Z",
+      "version": 1
+    },
+    "version": 1
+  },
+  "method": "get",
+  "name": "custom-calls",
+  "path": "/api/path-computation/custom-algorithms/watched/calls",
+  "status": 200
+}

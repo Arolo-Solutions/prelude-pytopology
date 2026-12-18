@@ -1,0 +1,29 @@
+{
+  "body": {
+    "atomic-path": {
+      "enabled": true,
+      "source": "def compute(ctx, params):\n    return None\n"
+    },
+    "capabilities": [
+      "ip"
+    ],
+    "changed-at": "2026-01-01T14:15:41.256352896Z",
+    "changed-by": "admin (token test)",
+    "created-at": "2026-01-01T14:15:41.256404542Z",
+    "description": "",
+    "display-name": "",
+    "enabled": false,
+    "monitor": false,
+    "name": "bare",
+    "parameters": null,
+    "sid-list": {
+      "enabled": false,
+      "source": ""
+    },
+    "version": 1
+  },
+  "method": "post",
+  "name": "custom-create-minimal",
+  "path": "/api/path-computation/custom-algorithms",
+  "status": 201
+}

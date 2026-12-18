@@ -1,0 +1,66 @@
+{
+  "body": {
+    "atomic-path": {
+      "enabled": true,
+      "source": "def compute(ctx, params):\n    best = None\n    ctx.log(\"%d candidates\" % params[\"candidates\"])\n    for p in ctx.k_shortest_paths(ctx.source, ctx.destination, params[\"candidates\"], metric=\"igp\"):\n        if p.hops \u003e params[\"max-hops\"]:\n            continue\n        if [n for n in p.nodes if n in params[\"avoid\"]]:\n            ctx.warn(\"avoid-applied\", \"candidate through an avoided node\")\n            continue\n        if p.cost.delay == None:\n            continue\n        if best == None or p.cost.delay \u003c best.cost.delay:\n            best = p\n    if best == None:\n        ctx.fail(\"no-path\", \"no candidate within %d hops\" % params[\"max-hops\"])\n    return {\"result\": {\"path\": best, \"algorithm\": params[\"sid-algorithm\"]}, \"details\": {\"best-delay-us\": best.cost.delay}}\n"
+    },
+    "capabilities": [
+      "sr-mpls",
+      "srv6"
+    ],
+    "changed-at": "2026-01-01T14:15:41.306829477Z",
+    "changed-by": "admin (token test)",
+    "created-at": "2026-01-01T14:15:41.253214193Z",
+    "description": "The lowest-delay path among the k shortest IGP paths",
+    "display-name": "Low delay among k shortest",
+    "enabled": true,
+    "monitor": true,
+    "name": "watched",
+    "parameters": [
+      {
+        "default": 8,
+        "max": 8,
+        "min": 1,
+        "name": "candidates",
+        "required": false,
+        "type": "int"
+      },
+      {
+        "min": 1,
+        "name": "max-hops",
+        "required": true,
+        "type": "int"
+      },
+      {
+        "default": [],
+        "max-items": 16,
+        "name": "avoid",
+        "required": false,
+        "type": "node-list"
+      },
+      {
+        "default": 0,
+        "name": "sid-algorithm",
+        "required": false,
+        "type": "algorithm"
+      }
+    ],
+    "run-time": {
+      "atomic-path": null,
+      "calls": 0,
+      "global": null,
+      "sid-list": null,
+      "since": "2026-01-01T14:15:41.306829477Z",
+      "version": 2
+    },
+    "sid-list": {
+      "enabled": false,
+      "source": ""
+    },
+    "version": 2
+  },
+  "method": "put",
+  "name": "custom-update",
+  "path": "/api/path-computation/custom-algorithms/watched",
+  "status": 200
+}

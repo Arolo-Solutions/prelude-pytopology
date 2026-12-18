@@ -1,0 +1,21 @@
+{
+  "body": {
+    "code": "invalid-request",
+    "detail": "required",
+    "details": {},
+    "errors": [
+      {
+        "detail": "required",
+        "pointer": "#/request"
+      }
+    ],
+    "instance": "/api/path-computation/history",
+    "status": 400,
+    "title": "Invalid request",
+    "type": "urn:gweb:problem:invalid-request"
+  },
+  "method": "post",
+  "name": "history-bad",
+  "path": "/api/path-computation/history",
+  "status": 400
+}

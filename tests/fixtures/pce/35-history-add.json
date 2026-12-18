@@ -1,0 +1,22 @@
+{
+  "body": {
+    "at": "2026-01-01T14:15:41.309263155Z",
+    "code": null,
+    "domain": "100",
+    "request": {
+      "dataplane": "sr-mpls",
+      "destination": {
+        "node": "PE3"
+      },
+      "domain": "100",
+      "source": {
+        "node": "PE1"
+      }
+    },
+    "status": 200
+  },
+  "method": "post",
+  "name": "history-add",
+  "path": "/api/path-computation/history",
+  "status": 201
+}

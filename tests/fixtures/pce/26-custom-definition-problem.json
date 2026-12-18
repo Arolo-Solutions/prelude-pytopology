@@ -1,0 +1,25 @@
+{
+  "body": {
+    "code": "invalid-request",
+    "detail": "the definition has 2 errors",
+    "details": {},
+    "errors": [
+      {
+        "detail": "name must only hold lower case letters, digits and hyphens",
+        "pointer": "#/name"
+      },
+      {
+        "detail": "at least one capability is required",
+        "pointer": "#/capabilities"
+      }
+    ],
+    "instance": "/api/path-computation/custom-algorithms",
+    "status": 400,
+    "title": "Invalid request",
+    "type": "urn:gweb:problem:invalid-request"
+  },
+  "method": "post",
+  "name": "custom-definition-problem",
+  "path": "/api/path-computation/custom-algorithms",
+  "status": 400
+}

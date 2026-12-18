@@ -1,0 +1,224 @@
+{
+  "body": {
+    "algorithm": {
+      "id": 0,
+      "link-attributes": "legacy",
+      "native-metric": "igp"
+    },
+    "computation": "dynamic",
+    "computed-at": "2026-01-01T14:15:41.243224976Z",
+    "cost": {
+      "delay": 200,
+      "hops": 2,
+      "igp": 20,
+      "te": 20
+    },
+    "dataplane": "sr-mpls",
+    "destination": {
+      "domain": "100",
+      "name": "PE2",
+      "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+      "prefix": "198.51.100.8/32",
+      "router-id": "198.51.100.8"
+    },
+    "duration-us": 145,
+    "ecmp": {
+      "branches": 2,
+      "paths": [
+        {
+          "hops": [
+            {
+              "border": false,
+              "cumulative": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "domain": "100",
+              "index": 0,
+              "link": {
+                "domain": "100",
+                "kind": "igp",
+                "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0005[1:3/IPv4/isis-l1]",
+                "local-address": "198.19.0.30",
+                "metric": {
+                  "delay": 100,
+                  "igp": 10,
+                  "te": 10
+                },
+                "remote-address": "198.19.0.31",
+                "scope": "isis-l1:49.0001"
+              },
+              "name": "PE1",
+              "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+              "pseudonode": false
+            },
+            {
+              "border": false,
+              "cumulative": {
+                "delay": 200,
+                "igp": 20,
+                "te": 20
+              },
+              "domain": "100",
+              "index": 1,
+              "link": {
+                "domain": "100",
+                "kind": "igp",
+                "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0008[4:1/IPv4/isis-l1]",
+                "local-address": "198.19.0.35",
+                "metric": {
+                  "delay": 100,
+                  "igp": 10,
+                  "te": 10
+                },
+                "remote-address": "198.19.0.34",
+                "scope": "isis-l1:49.0001"
+              },
+              "name": "AG1",
+              "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+              "pseudonode": false
+            },
+            {
+              "border": false,
+              "cumulative": {
+                "delay": 200,
+                "igp": 20,
+                "te": 20
+              },
+              "domain": "100",
+              "index": 2,
+              "name": "PE2",
+              "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+              "pseudonode": false
+            }
+          ]
+        },
+        {
+          "hops": [
+            {
+              "border": false,
+              "cumulative": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "domain": "100",
+              "index": 0,
+              "link": {
+                "domain": "100",
+                "kind": "igp",
+                "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0006[2:3/IPv4/isis-l1]",
+                "local-address": "198.19.0.32",
+                "metric": {
+                  "delay": 100,
+                  "igp": 10,
+                  "te": 10
+                },
+                "remote-address": "198.19.0.33",
+                "scope": "isis-l1:49.0001"
+              },
+              "name": "PE1",
+              "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+              "pseudonode": false
+            },
+            {
+              "border": false,
+              "cumulative": {
+                "delay": 200,
+                "igp": 20,
+                "te": 20
+              },
+              "domain": "100",
+              "index": 1,
+              "link": {
+                "domain": "100",
+                "kind": "igp",
+                "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0008[4:2/IPv4/isis-l1]",
+                "local-address": "198.19.0.37",
+                "metric": {
+                  "delay": 100,
+                  "igp": 10,
+                  "te": 10
+                },
+                "remote-address": "198.19.0.36",
+                "scope": "isis-l1:49.0001"
+              },
+              "name": "AG2",
+              "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006",
+              "pseudonode": false
+            },
+            {
+              "border": false,
+              "cumulative": {
+                "delay": 200,
+                "igp": 20,
+                "te": 20
+              },
+              "domain": "100",
+              "index": 2,
+              "name": "PE2",
+              "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+              "pseudonode": false
+            }
+          ]
+        }
+      ]
+    },
+    "encoding": {
+      "adjacency-segments": 0,
+      "optimal": true,
+      "segments": 1
+    },
+    "metric": "te",
+    "scopes-crossed": [
+      "isis-l1:49.0001"
+    ],
+    "segment-list": [
+      {
+        "algorithm": 0,
+        "domain": "100",
+        "from-hop": 0,
+        "name": "PE2",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+        "position": 0,
+        "sr-mpls": {
+          "index": 8,
+          "label": 16008
+        },
+        "to-hop": 2,
+        "type": "node"
+      }
+    ],
+    "source": {
+      "domain": "100",
+      "name": "PE1",
+      "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+      "router-id": "198.51.100.7"
+    },
+    "status": "ok",
+    "topology": {
+      "domain": "100",
+      "domains": [
+        {
+          "domain": "100",
+          "version": 204
+        },
+        {
+          "domain": "200",
+          "version": 41
+        },
+        {
+          "domain": "300",
+          "version": 25
+        }
+      ],
+      "version": 204
+    },
+    "warnings": []
+  },
+  "method": "post",
+  "name": "srmpls-te",
+  "path": "/api/path-computation",
+  "status": 200
+}

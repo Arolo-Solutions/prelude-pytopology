@@ -1,0 +1,4 @@
+# Config of the generator (README, Development). The Go packages of Prelude TE name
+# the schemas (pathcomp.Request, pathcomp_api.Problem...): the generated
+# classes keep those names, CamelCased (PathcompRequest, PathcompApiProblem).
+post_hooks: []

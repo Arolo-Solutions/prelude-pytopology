@@ -1,0 +1,12 @@
+{
+  "body": {
+    "calls": [],
+    "monitor": false,
+    "name": "bare",
+    "version": 1
+  },
+  "method": "get",
+  "name": "custom-calls-minimal",
+  "path": "/api/path-computation/custom-algorithms/bare/calls",
+  "status": 200
+}

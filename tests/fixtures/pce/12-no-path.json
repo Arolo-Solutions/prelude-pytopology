@@ -1,0 +1,22 @@
+{
+  "body": {
+    "code": "no-path",
+    "detail": "no path from PE1 to PE2 in the algorithm 0 topology on the igp metric; a path exists without the constraint include-all",
+    "details": {
+      "blocking-constraints": [
+        "include-all"
+      ],
+      "pruned-links": {
+        "include-all": 68
+      }
+    },
+    "instance": "/api/path-computation",
+    "status": 422,
+    "title": "No path",
+    "type": "urn:gweb:problem:no-path"
+  },
+  "method": "post",
+  "name": "no-path",
+  "path": "/api/path-computation",
+  "status": 422
+}

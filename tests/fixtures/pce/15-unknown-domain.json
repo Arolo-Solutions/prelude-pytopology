@@ -1,0 +1,15 @@
+{
+  "body": {
+    "code": "unknown-domain",
+    "detail": "unknown domain \"nope\"",
+    "details": {},
+    "instance": "/api/path-computation",
+    "status": 422,
+    "title": "Unknown domain",
+    "type": "urn:gweb:problem:unknown-domain"
+  },
+  "method": "post",
+  "name": "unknown-domain",
+  "path": "/api/path-computation",
+  "status": 422
+}

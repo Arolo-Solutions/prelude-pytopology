@@ -1,0 +1,33 @@
+{
+	"domains": [
+		"300",
+		"100",
+		"200"
+	],
+	"stats": {
+		"100": {
+			"node-count": 15,
+			"link-count": 97,
+			"prefix-count": 93,
+			"last-update": "2026-01-01T14:16:27.617714355Z",
+			"updates-total": 204,
+			"withdraw-total": 0
+		},
+		"200": {
+			"node-count": 4,
+			"link-count": 20,
+			"prefix-count": 16,
+			"last-update": "2026-01-01T14:16:27.616887218Z",
+			"updates-total": 40,
+			"withdraw-total": 0
+		},
+		"300": {
+			"node-count": 3,
+			"link-count": 12,
+			"prefix-count": 9,
+			"last-update": "2026-01-01T14:16:27.616914523Z",
+			"updates-total": 24,
+			"withdraw-total": 0
+		}
+	}
+}

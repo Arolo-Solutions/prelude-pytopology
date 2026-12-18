@@ -1,0 +1,21 @@
+{
+  "body": {
+    "code": "invalid-request",
+    "detail": "unknown field \"bogus\"",
+    "details": {},
+    "errors": [
+      {
+        "detail": "unknown field \"bogus\"",
+        "pointer": "#/bogus"
+      }
+    ],
+    "instance": "/api/path-computation",
+    "status": 400,
+    "title": "Invalid request",
+    "type": "urn:gweb:problem:invalid-request"
+  },
+  "method": "post",
+  "name": "invalid-request",
+  "path": "/api/path-computation",
+  "status": 400
+}

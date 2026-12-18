@@ -1,0 +1,570 @@
+{
+  "body": {
+    "computation": "explicit",
+    "computed-at": "2026-01-01T14:15:41.24797772Z",
+    "dataplane": "srv6",
+    "depth": {
+      "carriers": 1,
+      "msd": 4
+    },
+    "duration-us": 285,
+    "end": [
+      {
+        "domain": "100",
+        "name": "PE2",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+        "router-id": "198.51.100.8"
+      }
+    ],
+    "paths": [
+      {
+        "cost": {
+          "delay": 400,
+          "hops": 4,
+          "igp": 40,
+          "te": 40
+        },
+        "hops": [
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 100,
+              "igp": 10,
+              "te": 10
+            },
+            "domain": "100",
+            "index": 0,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0005[1:3/IPv6/isis-l1]",
+              "local-address": "2001:db8:ffff:f::1",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:f::2",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "PE1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 200,
+              "igp": 20,
+              "te": 20
+            },
+            "domain": "100",
+            "index": 1,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0001[1:3/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:6::1",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:6::2",
+              "scope": "isis-l2"
+            },
+            "name": "AG1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 300,
+              "igp": 30,
+              "te": 30
+            },
+            "domain": "100",
+            "index": 2,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0005[3:1/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:6::2",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:6::1",
+              "scope": "isis-l2"
+            },
+            "name": "P1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+            "pseudonode": false,
+            "segment": 1
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 400,
+              "igp": 40,
+              "te": 40
+            },
+            "domain": "100",
+            "index": 3,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0008[4:1/IPv6/isis-l1]",
+              "local-address": "2001:db8:ffff:11::2",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:11::1",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "AG1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+            "pseudonode": false,
+            "segment": 1
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 400,
+              "igp": 40,
+              "te": 40
+            },
+            "domain": "100",
+            "index": 4,
+            "name": "PE2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+            "pseudonode": false,
+            "segment": 1
+          }
+        ]
+      },
+      {
+        "cost": {
+          "delay": 900,
+          "hops": 5,
+          "igp": 50,
+          "te": 50
+        },
+        "hops": [
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 100,
+              "igp": 10,
+              "te": 10
+            },
+            "domain": "100",
+            "index": 0,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0006[2:3/IPv6/isis-l1]",
+              "local-address": "2001:db8:ffff:10::1",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:10::2",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "PE1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 200,
+              "igp": 20,
+              "te": 20
+            },
+            "domain": "100",
+            "index": 1,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0002[1:4/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:7::1",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:7::2",
+              "scope": "isis-l2"
+            },
+            "name": "AG2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 700,
+              "igp": 30,
+              "te": 30
+            },
+            "domain": "100",
+            "index": 2,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0002-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0001[1:1/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:1::2",
+              "metric": {
+                "delay": 500,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:1::1",
+              "scope": "isis-l2"
+            },
+            "name": "P2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0002",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 800,
+              "igp": 40,
+              "te": 40
+            },
+            "domain": "100",
+            "index": 3,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0005[3:1/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:6::2",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:6::1",
+              "scope": "isis-l2"
+            },
+            "name": "P1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+            "pseudonode": false,
+            "segment": 1
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 900,
+              "igp": 50,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 4,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0008[4:1/IPv6/isis-l1]",
+              "local-address": "2001:db8:ffff:11::2",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:11::1",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "AG1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+            "pseudonode": false,
+            "segment": 1
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 900,
+              "igp": 50,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 5,
+            "name": "PE2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+            "pseudonode": false,
+            "segment": 1
+          }
+        ]
+      },
+      {
+        "cost": {
+          "delay": 500,
+          "hops": 5,
+          "igp": 50,
+          "te": 50
+        },
+        "hops": [
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 100,
+              "igp": 10,
+              "te": 10
+            },
+            "domain": "100",
+            "index": 0,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0006[2:3/IPv6/isis-l1]",
+              "local-address": "2001:db8:ffff:10::1",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:10::2",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "PE1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 200,
+              "igp": 20,
+              "te": 20
+            },
+            "domain": "100",
+            "index": 1,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0005[2:2/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:e::2",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:e::1",
+              "scope": "isis-l2"
+            },
+            "name": "AG2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0006",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 300,
+              "igp": 30,
+              "te": 30
+            },
+            "domain": "100",
+            "index": 2,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0001[1:3/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:6::1",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:6::2",
+              "scope": "isis-l2"
+            },
+            "name": "AG1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+            "pseudonode": false,
+            "segment": 0
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 400,
+              "igp": 40,
+              "te": 40
+            },
+            "domain": "100",
+            "index": 3,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0005[3:1/IPv6/isis-l2]",
+              "local-address": "2001:db8:ffff:6::2",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:6::1",
+              "scope": "isis-l2"
+            },
+            "name": "P1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+            "pseudonode": false,
+            "segment": 1
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 500,
+              "igp": 50,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 4,
+            "link": {
+              "domain": "100",
+              "kind": "igp",
+              "link-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005-\u003eASN:64500/BGPLS:100/IGP:0000.0000.0008[4:1/IPv6/isis-l1]",
+              "local-address": "2001:db8:ffff:11::2",
+              "metric": {
+                "delay": 100,
+                "igp": 10,
+                "te": 10
+              },
+              "remote-address": "2001:db8:ffff:11::1",
+              "scope": "isis-l1:49.0001"
+            },
+            "name": "AG1",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+            "pseudonode": false,
+            "segment": 1
+          },
+          {
+            "border": false,
+            "cumulative": {
+              "delay": 500,
+              "igp": 50,
+              "te": 50
+            },
+            "domain": "100",
+            "index": 5,
+            "name": "PE2",
+            "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+            "pseudonode": false,
+            "segment": 1
+          }
+        ]
+      }
+    ],
+    "segment-list": [
+      {
+        "algorithm": 0,
+        "domain": "100",
+        "from-hop": 0,
+        "input": {
+          "node": "P1"
+        },
+        "name": "P1",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+        "position": 0,
+        "processed-at": "PE1",
+        "srv6": {
+          "behavior": 48,
+          "behavior-name": "End with NEXT-CSID, PSP \u0026 USD",
+          "sid": "fcbb:bb00:1::",
+          "usid": "0001",
+          "usid-type": "uN"
+        },
+        "to-hop": 2,
+        "type": "node"
+      },
+      {
+        "algorithm": 0,
+        "domain": "100",
+        "from-hop": 2,
+        "input": {
+          "node": "PE2"
+        },
+        "name": "PE2",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+        "position": 1,
+        "processed-at": "P1",
+        "srv6": {
+          "behavior": 48,
+          "behavior-name": "End with NEXT-CSID, PSP \u0026 USD",
+          "sid": "fcbb:bb00:8::",
+          "usid": "0008",
+          "usid-type": "uN"
+        },
+        "to-hop": 4,
+        "type": "node"
+      }
+    ],
+    "source": {
+      "domain": "100",
+      "name": "PE1",
+      "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+      "router-id": "198.51.100.7"
+    },
+    "status": "ok",
+    "topology": {
+      "domain": "100",
+      "domains": [
+        {
+          "domain": "100",
+          "version": 204
+        },
+        {
+          "domain": "200",
+          "version": 41
+        },
+        {
+          "domain": "300",
+          "version": 25
+        }
+      ],
+      "version": 204
+    },
+    "usid": {
+      "carriers": [
+        {
+          "address": "fcbb:bb00:1:8::",
+          "block": "fcbb:bb00::/32",
+          "usids": [
+            {
+              "segment": 0,
+              "value": "0001"
+            },
+            {
+              "segment": 1,
+              "value": "0008"
+            }
+          ]
+        }
+      ],
+      "format": "F3216"
+    },
+    "warnings": [
+      {
+        "code": "default-route-used",
+        "message": "the forwarding towards fcbb:bb00:1:: uses the ISIS attached-bit default route"
+      }
+    ]
+  },
+  "method": "post",
+  "name": "explicit-srv6",
+  "path": "/api/path-computation",
+  "status": 200
+}

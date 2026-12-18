@@ -1,0 +1,17 @@
+{
+	"id": 1,
+	"created_at": "0001-01-01T00:00:00Z",
+	"updated_at": "0001-01-01T00:00:00Z",
+	"name": "o",
+	"description": "",
+	"type": "nats",
+	"enabled": false,
+	"connection-url": "nats://x:4222",
+	"use-tls": false,
+	"ca-cert-path": "",
+	"nats-nkey-public": "",
+	"state": "",
+	"last-state-change": "0001-01-01T00:00:00Z",
+	"last-error": "",
+	"connected-at": null
+}

@@ -1,0 +1,21 @@
+{
+  "body": {
+    "code": "invalid-request",
+    "detail": "constraints does not apply on the ip dataplane",
+    "details": {},
+    "errors": [
+      {
+        "detail": "constraints does not apply on the ip dataplane",
+        "pointer": "#/constraints"
+      }
+    ],
+    "instance": "/api/path-computation",
+    "status": 400,
+    "title": "Invalid request",
+    "type": "urn:gweb:problem:invalid-request"
+  },
+  "method": "post",
+  "name": "no-path-ip-maxcost",
+  "path": "/api/path-computation",
+  "status": 400
+}

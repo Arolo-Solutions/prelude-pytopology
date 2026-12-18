@@ -1,0 +1,9 @@
+{
+  "body": {
+    "valid": true
+  },
+  "method": "post",
+  "name": "custom-check",
+  "path": "/api/path-computation/custom-algorithms/check",
+  "status": 200
+}

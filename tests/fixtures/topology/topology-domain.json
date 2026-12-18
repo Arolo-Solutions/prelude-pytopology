@@ -1,0 +1,2062 @@
+{
+	"domain": "300",
+	"version": 25,
+	"stats": {
+		"node-count": 3,
+		"link-count": 12,
+		"prefix-count": 9,
+		"last-update": "2026-01-01T14:16:27.616914523Z",
+		"updates-total": 24,
+		"withdraw-total": 0
+	},
+	"nodes": [
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201",
+			"instance-id": 300,
+			"name": "ASBR2",
+			"router-id": "0000.0000.0201",
+			"te-router-id": "198.51.100.201",
+			"asn": 64510,
+			"protocol-id": 2,
+			"area-id": "0",
+			"scopes": [
+				"isis-l2"
+			],
+			"isis-area-addresses": [
+				"49.0000"
+			],
+			"is-pseudonode": false,
+			"sr-mpls": {
+				"capabilities": {
+					"ipv4-supported": true,
+					"ipv6-supported": true,
+					"srgb-ranges": [
+						{
+							"base": 16000,
+							"size": 8000
+						}
+					],
+					"srlb-ranges": [
+						{
+							"base": 15000,
+							"size": 1000
+						}
+					],
+					"srgb-base": 16000,
+					"srgb-range": 8000,
+					"srlb-base": 15000,
+					"srlb-range": 1000
+				},
+				"node-sids": [
+					{
+						"prefix": "198.51.100.201/32",
+						"index": 201,
+						"sid": 16201,
+						"algorithm": 0
+					},
+					{
+						"prefix": "198.51.100.201/32",
+						"index": 1201,
+						"sid": 17201,
+						"algorithm": 128
+					}
+				]
+			},
+			"flex-algo": {
+				"algorithms": [
+					0,
+					1,
+					128
+				],
+				"definitions": [
+					{
+						"algorithm": 128,
+						"scope": "isis-l2",
+						"metric-type": 0,
+						"metric-type-name": "IGP",
+						"calc-type": 0,
+						"calc-type-name": "SPF",
+						"priority": 100,
+						"m-flag": false,
+						"exclude-any": 2,
+						"exclude-any-bits": [
+							1
+						]
+					}
+				]
+			},
+			"srv6": {
+				"capabilities": {
+					"oam": false
+				},
+				"locators": [
+					{
+						"locator": "fcbb:cc00:c9::/48",
+						"algorithm": 0
+					},
+					{
+						"locator": "fcbb:cc01:c9::/48",
+						"algorithm": 128
+					}
+				],
+				"sids": [
+					{
+						"sid": "fcbb:cc00:c9::",
+						"locator": "fcbb:cc00:c9::/48",
+						"endpoint-behavior": 48,
+						"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+						"algorithm": 0,
+						"flags": 0,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 0,
+							"local-arg": 80
+						},
+						"scope": "isis-l2"
+					},
+					{
+						"sid": "fcbb:cc01:c9::",
+						"locator": "fcbb:cc01:c9::/48",
+						"endpoint-behavior": 48,
+						"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+						"algorithm": 128,
+						"flags": 0,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 0,
+							"local-arg": 80
+						},
+						"scope": "isis-l2"
+					}
+				]
+			},
+			"outgoing-links": 4,
+			"incoming-links": 4,
+			"prefix-count": 3,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"scope-attributes": [
+				{
+					"scope": "isis-l2",
+					"sr-algorithms": [
+						0,
+						1,
+						128
+					]
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202",
+			"instance-id": 300,
+			"name": "P5",
+			"router-id": "0000.0000.0202",
+			"te-router-id": "198.51.100.202",
+			"asn": 64510,
+			"protocol-id": 2,
+			"area-id": "0",
+			"scopes": [
+				"isis-l2"
+			],
+			"isis-area-addresses": [
+				"49.0000"
+			],
+			"is-pseudonode": false,
+			"sr-mpls": {
+				"capabilities": {
+					"ipv4-supported": true,
+					"ipv6-supported": true,
+					"srgb-ranges": [
+						{
+							"base": 16000,
+							"size": 8000
+						}
+					],
+					"srlb-ranges": [
+						{
+							"base": 15000,
+							"size": 1000
+						}
+					],
+					"srgb-base": 16000,
+					"srgb-range": 8000,
+					"srlb-base": 15000,
+					"srlb-range": 1000
+				},
+				"node-sids": [
+					{
+						"prefix": "198.51.100.202/32",
+						"index": 202,
+						"sid": 16202,
+						"algorithm": 0
+					},
+					{
+						"prefix": "198.51.100.202/32",
+						"index": 1202,
+						"sid": 17202,
+						"algorithm": 128
+					}
+				]
+			},
+			"flex-algo": {
+				"algorithms": [
+					0,
+					1,
+					128
+				]
+			},
+			"srv6": {
+				"capabilities": {
+					"oam": false
+				},
+				"locators": [
+					{
+						"locator": "fcbb:cc01:ca::/48",
+						"algorithm": 128
+					},
+					{
+						"locator": "fcbb:cc00:ca::/48",
+						"algorithm": 0
+					}
+				],
+				"sids": [
+					{
+						"sid": "fcbb:cc00:ca::",
+						"locator": "fcbb:cc00:ca::/48",
+						"endpoint-behavior": 48,
+						"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+						"algorithm": 0,
+						"flags": 0,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 0,
+							"local-arg": 80
+						},
+						"scope": "isis-l2"
+					},
+					{
+						"sid": "fcbb:cc01:ca::",
+						"locator": "fcbb:cc01:ca::/48",
+						"endpoint-behavior": 48,
+						"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+						"algorithm": 128,
+						"flags": 0,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 0,
+							"local-arg": 80
+						},
+						"scope": "isis-l2"
+					}
+				]
+			},
+			"outgoing-links": 4,
+			"incoming-links": 4,
+			"prefix-count": 3,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"scope-attributes": [
+				{
+					"scope": "isis-l2",
+					"sr-algorithms": [
+						0,
+						1,
+						128
+					]
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203",
+			"instance-id": 300,
+			"name": "PE6",
+			"router-id": "0000.0000.0203",
+			"te-router-id": "198.51.100.203",
+			"asn": 64510,
+			"protocol-id": 2,
+			"area-id": "0",
+			"scopes": [
+				"isis-l2"
+			],
+			"isis-area-addresses": [
+				"49.0000"
+			],
+			"is-pseudonode": false,
+			"sr-mpls": {
+				"capabilities": {
+					"ipv4-supported": true,
+					"ipv6-supported": true,
+					"srgb-ranges": [
+						{
+							"base": 16000,
+							"size": 8000
+						}
+					],
+					"srlb-ranges": [
+						{
+							"base": 15000,
+							"size": 1000
+						}
+					],
+					"srgb-base": 16000,
+					"srgb-range": 8000,
+					"srlb-base": 15000,
+					"srlb-range": 1000
+				},
+				"node-sids": [
+					{
+						"prefix": "198.51.100.203/32",
+						"index": 203,
+						"sid": 16203,
+						"algorithm": 0
+					},
+					{
+						"prefix": "198.51.100.203/32",
+						"index": 1203,
+						"sid": 17203,
+						"algorithm": 128
+					}
+				]
+			},
+			"flex-algo": {
+				"algorithms": [
+					0,
+					1,
+					128
+				]
+			},
+			"srv6": {
+				"capabilities": {
+					"oam": false
+				},
+				"locators": [
+					{
+						"locator": "fcbb:cc00:cb::/48",
+						"algorithm": 0
+					},
+					{
+						"locator": "fcbb:cc01:cb::/48",
+						"algorithm": 128
+					}
+				],
+				"sids": [
+					{
+						"sid": "fcbb:cc00:cb::",
+						"locator": "fcbb:cc00:cb::/48",
+						"endpoint-behavior": 48,
+						"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+						"algorithm": 0,
+						"flags": 0,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 0,
+							"local-arg": 80
+						},
+						"scope": "isis-l2"
+					},
+					{
+						"sid": "fcbb:cc01:cb::",
+						"locator": "fcbb:cc01:cb::/48",
+						"endpoint-behavior": 48,
+						"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+						"algorithm": 128,
+						"flags": 0,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 0,
+							"local-arg": 80
+						},
+						"scope": "isis-l2"
+					}
+				]
+			},
+			"outgoing-links": 4,
+			"incoming-links": 4,
+			"prefix-count": 3,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"msd": [
+				{
+					"type": 1,
+					"value": 10,
+					"name": "base-mpls-imposition"
+				},
+				{
+					"type": 44,
+					"value": 4,
+					"name": "srh-max-h-encaps"
+				}
+			],
+			"scope-attributes": [
+				{
+					"scope": "isis-l2",
+					"sr-algorithms": [
+						0,
+						1,
+						128
+					]
+				}
+			]
+		}
+	],
+	"links": [
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201->ASN:64510/BGPLS:300/IGP:0000.0000.0203[2:2/IPv6/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201-_ASN_64510_BGPLS_300_IGP_0000_0000_0203_2_2_IPv6_isis-l2_-cbde1aa0",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"link-local-id": 2,
+			"link-remote-id": 2,
+			"address-family": "IPv6",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 30,
+				"te": 30,
+				"delay": 300
+			},
+			"delay": {
+				"min": 300,
+				"max": 310,
+				"average": 310,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44103,
+						"protected": false,
+						"flags": {
+							"raw": 176,
+							"isis": {
+								"ipv6": true,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:c9:e002::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					},
+					{
+						"sid": "fcbb:cc01:c9:e003::",
+						"algorithm": 128,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"local-address": "2001:db8:ffff:7d3::1",
+			"remote-address": "2001:db8:ffff:7d3::2",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 30,
+					"min-delay": 300,
+					"average-delay": 305
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202->ASN:64510/BGPLS:300/IGP:0000.0000.0201[1:1/IPv4/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202-_ASN_64510_BGPLS_300_IGP_0000_0000_0201_1_1_IPv4_isis-l2_-da9dc7bd",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"link-local-id": 1,
+			"link-remote-id": 1,
+			"address-family": "IPv4",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44200,
+						"protected": false,
+						"flags": {
+							"raw": 48,
+							"isis": {
+								"ipv6": false,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"local-address": "198.19.15.163",
+			"remote-address": "198.19.15.162",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202->ASN:64510/BGPLS:300/IGP:0000.0000.0203[2:1/IPv4/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202-_ASN_64510_BGPLS_300_IGP_0000_0000_0203_2_1_IPv4_isis-l2_-b514d0a2",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"link-local-id": 2,
+			"link-remote-id": 1,
+			"address-family": "IPv4",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44202,
+						"protected": false,
+						"flags": {
+							"raw": 48,
+							"isis": {
+								"ipv6": false,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"local-address": "198.19.15.164",
+			"remote-address": "198.19.15.165",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202->ASN:64510/BGPLS:300/IGP:0000.0000.0203[2:1/IPv6/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202-_ASN_64510_BGPLS_300_IGP_0000_0000_0203_2_1_IPv6_isis-l2_-d53c1158",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"link-local-id": 2,
+			"link-remote-id": 1,
+			"address-family": "IPv6",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44203,
+						"protected": false,
+						"flags": {
+							"raw": 176,
+							"isis": {
+								"ipv6": true,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:ca:e002::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					},
+					{
+						"sid": "fcbb:cc01:ca:e003::",
+						"algorithm": 128,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"local-address": "2001:db8:ffff:7d2::1",
+			"remote-address": "2001:db8:ffff:7d2::2",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203->ASN:64510/BGPLS:300/IGP:0000.0000.0201[2:2/IPv4/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203-_ASN_64510_BGPLS_300_IGP_0000_0000_0201_2_2_IPv4_isis-l2_-f810c062",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"link-local-id": 2,
+			"link-remote-id": 2,
+			"address-family": "IPv4",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 30,
+				"te": 30,
+				"delay": 300
+			},
+			"delay": {
+				"min": 300,
+				"max": 310,
+				"average": 310,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44302,
+						"protected": false,
+						"flags": {
+							"raw": 48,
+							"isis": {
+								"ipv6": false,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"local-address": "198.19.15.167",
+			"remote-address": "198.19.15.166",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 30,
+					"min-delay": 300,
+					"average-delay": 305
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203->ASN:64510/BGPLS:300/IGP:0000.0000.0201[2:2/IPv6/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203-_ASN_64510_BGPLS_300_IGP_0000_0000_0201_2_2_IPv6_isis-l2_-b2ca1c18",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"link-local-id": 2,
+			"link-remote-id": 2,
+			"address-family": "IPv6",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 30,
+				"te": 30,
+				"delay": 300
+			},
+			"delay": {
+				"min": 300,
+				"max": 310,
+				"average": 310,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44303,
+						"protected": false,
+						"flags": {
+							"raw": 176,
+							"isis": {
+								"ipv6": true,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:cb:e002::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					},
+					{
+						"sid": "fcbb:cc01:cb:e003::",
+						"algorithm": 128,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"local-address": "2001:db8:ffff:7d3::2",
+			"remote-address": "2001:db8:ffff:7d3::1",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 30,
+					"min-delay": 300,
+					"average-delay": 305
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203->ASN:64510/BGPLS:300/IGP:0000.0000.0202[1:2/IPv4/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203-_ASN_64510_BGPLS_300_IGP_0000_0000_0202_1_2_IPv4_isis-l2_-98c17776",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"link-local-id": 1,
+			"link-remote-id": 2,
+			"address-family": "IPv4",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44300,
+						"protected": false,
+						"flags": {
+							"raw": 48,
+							"isis": {
+								"ipv6": false,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"local-address": "198.19.15.165",
+			"remote-address": "198.19.15.164",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203->ASN:64510/BGPLS:300/IGP:0000.0000.0202[1:2/IPv6/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203-_ASN_64510_BGPLS_300_IGP_0000_0000_0202_1_2_IPv6_isis-l2_-0f42765c",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"link-local-id": 1,
+			"link-remote-id": 2,
+			"address-family": "IPv6",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44301,
+						"protected": false,
+						"flags": {
+							"raw": 176,
+							"isis": {
+								"ipv6": true,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:cb:e000::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					},
+					{
+						"sid": "fcbb:cc01:cb:e001::",
+						"algorithm": 128,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"local-address": "2001:db8:ffff:7d2::2",
+			"remote-address": "2001:db8:ffff:7d2::1",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201->ASN:64510/BGPLS:300/IGP:0000.0000.0202[1:1/IPv4/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201-_ASN_64510_BGPLS_300_IGP_0000_0000_0202_1_1_IPv4_isis-l2_-b292f5fd",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"link-local-id": 1,
+			"link-remote-id": 1,
+			"address-family": "IPv4",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44100,
+						"protected": false,
+						"flags": {
+							"raw": 48,
+							"isis": {
+								"ipv6": false,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"local-address": "198.19.15.162",
+			"remote-address": "198.19.15.163",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201->ASN:64510/BGPLS:300/IGP:0000.0000.0202[1:1/IPv6/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201-_ASN_64510_BGPLS_300_IGP_0000_0000_0202_1_1_IPv6_isis-l2_-b470f3f7",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"link-local-id": 1,
+			"link-remote-id": 1,
+			"address-family": "IPv6",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44101,
+						"protected": false,
+						"flags": {
+							"raw": 176,
+							"isis": {
+								"ipv6": true,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:c9:e000::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					},
+					{
+						"sid": "fcbb:cc01:c9:e001::",
+						"algorithm": 128,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"local-address": "2001:db8:ffff:7d1::1",
+			"remote-address": "2001:db8:ffff:7d1::2",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201->ASN:64510/BGPLS:300/IGP:0000.0000.0203[2:2/IPv4/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201-_ASN_64510_BGPLS_300_IGP_0000_0000_0203_2_2_IPv4_isis-l2_-6e633a8a",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"link-local-id": 2,
+			"link-remote-id": 2,
+			"address-family": "IPv4",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 30,
+				"te": 30,
+				"delay": 300
+			},
+			"delay": {
+				"min": 300,
+				"max": 310,
+				"average": 310,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44102,
+						"protected": false,
+						"flags": {
+							"raw": 48,
+							"isis": {
+								"ipv6": false,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"local-address": "198.19.15.166",
+			"remote-address": "198.19.15.167",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 30,
+					"min-delay": 300,
+					"average-delay": 305
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202->ASN:64510/BGPLS:300/IGP:0000.0000.0201[1:1/IPv6/isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202-_ASN_64510_BGPLS_300_IGP_0000_0000_0201_1_1_IPv6_isis-l2_-7b1ca4b7",
+			"instance-id": 300,
+			"local-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"remote-node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"link-local-id": 1,
+			"link-remote-id": 1,
+			"address-family": "IPv6",
+			"scope": "isis-l2",
+			"metric": {
+				"igp": 10,
+				"te": 10,
+				"delay": 200
+			},
+			"delay": {
+				"min": 200,
+				"max": 210,
+				"average": 210,
+				"jitter": 0
+			},
+			"bandwidth": 10000000,
+			"reservable-bandwidth": 10000000,
+			"unreserved-bandwidth": [
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000,
+				10000000
+			],
+			"admin-group": 0,
+			"legacy-attributes": [
+				"igp-metric",
+				"admin-group",
+				"te-metric",
+				"min-delay",
+				"max-delay",
+				"average-delay",
+				"bandwidth",
+				"reservable-bandwidth",
+				"unreserved-bandwidth"
+			],
+			"sr-mpls": {
+				"adjacency-sids": [
+					{
+						"sid": 44201,
+						"protected": false,
+						"flags": {
+							"raw": 176,
+							"isis": {
+								"ipv6": true,
+								"backup": false,
+								"value": true,
+								"local": true,
+								"set": false,
+								"persistent": false
+							}
+						},
+						"weight": 0
+					}
+				]
+			},
+			"srv6": {
+				"end-x-sids": [
+					{
+						"sid": "fcbb:cc00:ca:e000::",
+						"algorithm": 0,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					},
+					{
+						"sid": "fcbb:cc01:ca:e001::",
+						"algorithm": 128,
+						"weight": 0,
+						"endpoint-behavior": 57,
+						"endpoint-behavior-name": "End.X with NEXT-CSID, PSP & USD",
+						"protected": false,
+						"sid-structure": {
+							"local-block": 32,
+							"local-node": 16,
+							"local-func": 16,
+							"local-arg": 64
+						}
+					}
+				]
+			},
+			"local-address": "2001:db8:ffff:7d1::2",
+			"remote-address": "2001:db8:ffff:7d1::1",
+			"link-type": 1,
+			"protocol-id": 2,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"asla": [
+				{
+					"sabm": "10000000",
+					"udabm": "",
+					"r-flag": false,
+					"s-flag": false,
+					"f-flag": false,
+					"x-flag": true,
+					"te-metric": 10,
+					"min-delay": 200,
+					"average-delay": 205
+				}
+			]
+		}
+	],
+	"prefixes": [
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202/fcbb:cc01:ca::/48[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202_fcbb_cc01_ca___48_isis-l2_-2749bd95",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"prefix": "fcbb:cc01:ca::/48",
+			"scope": "isis-l2",
+			"prefix-length": 48,
+			"ip-version": 6,
+			"metric": 0,
+			"srv6": {
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 128
+			},
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "00",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": false,
+					"elc": false,
+					"anycast": false
+				}
+			},
+			"srv6-locators": [
+				{
+					"algorithm": 128,
+					"flags": 0,
+					"d-flag": false,
+					"metric": 0
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203/198.51.100.203/32[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203_198_51_100_203_32_isis-l2_-5d75ceb9",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"prefix": "198.51.100.203/32",
+			"scope": "isis-l2",
+			"prefix-length": 32,
+			"ip-version": 4,
+			"sr-mpls": {
+				"prefix-sids": [
+					{
+						"index": 203,
+						"sid": 16203,
+						"algorithm": 0,
+						"flags": {
+							"raw": 64,
+							"node-sid": true
+						}
+					},
+					{
+						"index": 1203,
+						"sid": 17203,
+						"algorithm": 128,
+						"flags": {
+							"raw": 64,
+							"node-sid": true
+						}
+					}
+				]
+			},
+			"metric": 0,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "20",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": true,
+					"elc": false,
+					"anycast": false
+				}
+			}
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203/fcbb:cc00:cb::/48[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203_fcbb_cc00_cb___48_isis-l2_-94cce8d4",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"prefix": "fcbb:cc00:cb::/48",
+			"scope": "isis-l2",
+			"prefix-length": 48,
+			"ip-version": 6,
+			"metric": 0,
+			"srv6": {
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 0
+			},
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "00",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": false,
+					"elc": false,
+					"anycast": false
+				}
+			},
+			"srv6-locators": [
+				{
+					"algorithm": 0,
+					"flags": 0,
+					"d-flag": false,
+					"metric": 0
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201/198.51.100.201/32[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201_198_51_100_201_32_isis-l2_-4b4dd7e1",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"prefix": "198.51.100.201/32",
+			"scope": "isis-l2",
+			"prefix-length": 32,
+			"ip-version": 4,
+			"sr-mpls": {
+				"prefix-sids": [
+					{
+						"index": 201,
+						"sid": 16201,
+						"algorithm": 0,
+						"flags": {
+							"raw": 64,
+							"node-sid": true
+						}
+					},
+					{
+						"index": 1201,
+						"sid": 17201,
+						"algorithm": 128,
+						"flags": {
+							"raw": 64,
+							"node-sid": true
+						}
+					}
+				]
+			},
+			"metric": 0,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "20",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": true,
+					"elc": false,
+					"anycast": false
+				}
+			}
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201/fcbb:cc00:c9::/48[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201_fcbb_cc00_c9___48_isis-l2_-c4d3baf3",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"prefix": "fcbb:cc00:c9::/48",
+			"scope": "isis-l2",
+			"prefix-length": 48,
+			"ip-version": 6,
+			"metric": 0,
+			"srv6": {
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 0
+			},
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "00",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": false,
+					"elc": false,
+					"anycast": false
+				}
+			},
+			"srv6-locators": [
+				{
+					"algorithm": 0,
+					"flags": 0,
+					"d-flag": false,
+					"metric": 0
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201/fcbb:cc01:c9::/48[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0201_fcbb_cc01_c9___48_isis-l2_-b1cdd01a",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0201",
+			"prefix": "fcbb:cc01:c9::/48",
+			"scope": "isis-l2",
+			"prefix-length": 48,
+			"ip-version": 6,
+			"metric": 0,
+			"srv6": {
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 128
+			},
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "00",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": false,
+					"elc": false,
+					"anycast": false
+				}
+			},
+			"srv6-locators": [
+				{
+					"algorithm": 128,
+					"flags": 0,
+					"d-flag": false,
+					"metric": 0
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202/198.51.100.202/32[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202_198_51_100_202_32_isis-l2_-936fbc9f",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"prefix": "198.51.100.202/32",
+			"scope": "isis-l2",
+			"prefix-length": 32,
+			"ip-version": 4,
+			"sr-mpls": {
+				"prefix-sids": [
+					{
+						"index": 202,
+						"sid": 16202,
+						"algorithm": 0,
+						"flags": {
+							"raw": 64,
+							"node-sid": true
+						}
+					},
+					{
+						"index": 1202,
+						"sid": 17202,
+						"algorithm": 128,
+						"flags": {
+							"raw": 64,
+							"node-sid": true
+						}
+					}
+				]
+			},
+			"metric": 0,
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "20",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": true,
+					"elc": false,
+					"anycast": false
+				}
+			}
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202/fcbb:cc00:ca::/48[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0202_fcbb_cc00_ca___48_isis-l2_-1a77db2c",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0202",
+			"prefix": "fcbb:cc00:ca::/48",
+			"scope": "isis-l2",
+			"prefix-length": 48,
+			"ip-version": 6,
+			"metric": 0,
+			"srv6": {
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 0
+			},
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "00",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": false,
+					"elc": false,
+					"anycast": false
+				}
+			},
+			"srv6-locators": [
+				{
+					"algorithm": 0,
+					"flags": 0,
+					"d-flag": false,
+					"metric": 0
+				}
+			]
+		},
+		{
+			"key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203/fcbb:cc01:cb::/48[isis-l2]",
+			"safe-id": "ASN_64510_BGPLS_300_IGP_0000_0000_0203_fcbb_cc01_cb___48_isis-l2_-2438a2a5",
+			"instance-id": 300,
+			"node-key": "ASN:64510/BGPLS:300/IGP:0000.0000.0203",
+			"prefix": "fcbb:cc01:cb::/48",
+			"scope": "isis-l2",
+			"prefix-length": 48,
+			"ip-version": 6,
+			"metric": 0,
+			"srv6": {
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 128
+			},
+			"source-peers": [
+				"static-import"
+			],
+			"last-update": "2026-01-01T00:00:00Z",
+			"prefix-attribute-flags": {
+				"raw": "00",
+				"isis": {
+					"external": false,
+					"re-advertisement": false,
+					"node": false,
+					"elc": false,
+					"anycast": false
+				}
+			},
+			"srv6-locators": [
+				{
+					"algorithm": 128,
+					"flags": 0,
+					"d-flag": false,
+					"metric": 0
+				}
+			]
+		}
+	]
+}

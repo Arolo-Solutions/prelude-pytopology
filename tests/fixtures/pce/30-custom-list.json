@@ -1,0 +1,53 @@
+{
+  "body": [
+    {
+      "atomic-path": {
+        "enabled": true
+      },
+      "capabilities": [
+        "sr-mpls",
+        "srv6"
+      ],
+      "description": "The lowest-delay path among the k shortest IGP paths",
+      "display-name": "Low delay among k shortest",
+      "name": "watched",
+      "parameters": [
+        {
+          "default": 8,
+          "max": 8,
+          "min": 1,
+          "name": "candidates",
+          "required": false,
+          "type": "int"
+        },
+        {
+          "min": 1,
+          "name": "max-hops",
+          "required": true,
+          "type": "int"
+        },
+        {
+          "default": [],
+          "max-items": 16,
+          "name": "avoid",
+          "required": false,
+          "type": "node-list"
+        },
+        {
+          "default": 0,
+          "name": "sid-algorithm",
+          "required": false,
+          "type": "algorithm"
+        }
+      ],
+      "sid-list": {
+        "enabled": false
+      },
+      "version": 1
+    }
+  ],
+  "method": "get",
+  "name": "custom-list",
+  "path": "/api/path-computation/custom-algorithms",
+  "status": 200
+}

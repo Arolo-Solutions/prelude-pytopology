@@ -1,0 +1,178 @@
+{
+	"key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+	"safe-id": "ASN_64500_BGPLS_100_IGP_0000_0000_0001",
+	"instance-id": 100,
+	"name": "P1",
+	"router-id": "0000.0000.0001",
+	"te-router-id": "198.51.100.1",
+	"asn": 64500,
+	"protocol-id": 2,
+	"area-id": "0",
+	"scopes": [
+		"isis-l2"
+	],
+	"isis-area-addresses": [
+		"49.0000"
+	],
+	"is-pseudonode": false,
+	"sr-mpls": {
+		"capabilities": {
+			"ipv4-supported": true,
+			"ipv6-supported": true,
+			"srgb-ranges": [
+				{
+					"base": 16000,
+					"size": 8000
+				}
+			],
+			"srlb-ranges": [
+				{
+					"base": 15000,
+					"size": 1000
+				}
+			],
+			"srgb-base": 16000,
+			"srgb-range": 8000,
+			"srlb-base": 15000,
+			"srlb-range": 1000
+		},
+		"node-sids": [
+			{
+				"prefix": "198.51.100.1/32",
+				"index": 1,
+				"sid": 16001,
+				"algorithm": 0
+			},
+			{
+				"prefix": "198.51.100.1/32",
+				"index": 1001,
+				"sid": 17001,
+				"algorithm": 128
+			},
+			{
+				"prefix": "198.51.100.1/32",
+				"index": 2001,
+				"sid": 18001,
+				"algorithm": 129
+			}
+		]
+	},
+	"flex-algo": {
+		"algorithms": [
+			0,
+			1,
+			128,
+			129
+		],
+		"definitions": [
+			{
+				"algorithm": 128,
+				"scope": "isis-l2",
+				"metric-type": 0,
+				"metric-type-name": "IGP",
+				"calc-type": 0,
+				"calc-type-name": "SPF",
+				"priority": 100,
+				"m-flag": false,
+				"exclude-any": 2,
+				"exclude-any-bits": [
+					1
+				]
+			},
+			{
+				"algorithm": 129,
+				"scope": "isis-l2",
+				"metric-type": 1,
+				"metric-type-name": "Delay",
+				"calc-type": 0,
+				"calc-type-name": "SPF",
+				"priority": 100,
+				"m-flag": false
+			}
+		]
+	},
+	"srv6": {
+		"capabilities": {
+			"oam": false
+		},
+		"locators": [
+			{
+				"locator": "fcbb:bb00:1::/48",
+				"algorithm": 0
+			},
+			{
+				"locator": "fcbb:bb01:1::/48",
+				"algorithm": 128
+			},
+			{
+				"locator": "fcbb:bb02:1::/48",
+				"algorithm": 129
+			}
+		],
+		"sids": [
+			{
+				"sid": "fcbb:bb00:1::",
+				"locator": "fcbb:bb00:1::/48",
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 0,
+				"flags": 0,
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"scope": "isis-l2"
+			},
+			{
+				"sid": "fcbb:bb01:1::",
+				"locator": "fcbb:bb01:1::/48",
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 128,
+				"flags": 0,
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"scope": "isis-l2"
+			},
+			{
+				"sid": "fcbb:bb02:1::",
+				"locator": "fcbb:bb02:1::/48",
+				"endpoint-behavior": 48,
+				"endpoint-behavior-name": "End with NEXT-CSID, PSP & USD",
+				"algorithm": 129,
+				"flags": 0,
+				"sid-structure": {
+					"local-block": 32,
+					"local-node": 16,
+					"local-func": 0,
+					"local-arg": 80
+				},
+				"scope": "isis-l2"
+			}
+		]
+	},
+	"outgoing-links": 6,
+	"incoming-links": 6,
+	"prefix-count": 4,
+	"source-peers": [
+		"static-import"
+	],
+	"last-update": "2026-01-01T00:00:00Z",
+	"scope-attributes": [
+		{
+			"scope": "isis-l2",
+			"sr-algorithms": [
+				0,
+				1,
+				128,
+				129
+			]
+		}
+	]
+}

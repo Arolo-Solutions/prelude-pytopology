@@ -1,0 +1,15 @@
+{
+  "body": {
+    "code": "custom-algorithm-not-found",
+    "detail": "no enabled custom algorithm nope",
+    "details": {},
+    "instance": "/api/path-computation",
+    "status": 422,
+    "title": "Custom algorithm not found",
+    "type": "urn:gweb:problem:custom-algorithm-not-found"
+  },
+  "method": "post",
+  "name": "custom-unknown",
+  "path": "/api/path-computation",
+  "status": 422
+}

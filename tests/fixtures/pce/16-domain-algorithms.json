@@ -1,0 +1,189 @@
+{
+  "body": {
+    "algorithms": [
+      {
+        "id": 0,
+        "native-metric": "igp",
+        "sr-mpls": {
+          "nodes-with-sid": 13,
+          "participating-nodes": 13,
+          "usable-links": 24
+        },
+        "srv6": {
+          "nodes-with-sid": 13,
+          "participating-nodes": 13,
+          "usable-links": 24
+        }
+      },
+      {
+        "id": 1,
+        "native-metric": "igp",
+        "sr-mpls": {
+          "nodes-with-sid": 0,
+          "nodes-without-sid": [
+            "AG1",
+            "AG2",
+            "AG3",
+            "ASBR1",
+            "BR1",
+            "P1",
+            "P2",
+            "P3",
+            "P4",
+            "PE1",
+            "PE2",
+            "PE3",
+            "PE4"
+          ],
+          "participating-nodes": 13,
+          "usable-links": 24
+        }
+      },
+      {
+        "id": 128,
+        "native-metric": "igp",
+        "scopes": [
+          {
+            "fad": {
+              "advertised-by": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+              "exclude-any": [
+                1
+              ],
+              "m-flag": false,
+              "metric-type": 0,
+              "priority": 100,
+              "scope": {
+                "area": "49.0001",
+                "domain": "100",
+                "protocol": "isis-l1"
+              }
+            },
+            "metric": "igp",
+            "scope": "isis-l1:49.0001",
+            "usable": true
+          },
+          {
+            "fad": {
+              "advertised-by": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "exclude-any": [
+                1
+              ],
+              "m-flag": false,
+              "metric-type": 0,
+              "priority": 100,
+              "scope": {
+                "area": "49.0002",
+                "domain": "100",
+                "protocol": "isis-l1"
+              }
+            },
+            "metric": "igp",
+            "scope": "isis-l1:49.0002",
+            "usable": true
+          },
+          {
+            "fad": {
+              "advertised-by": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+              "exclude-any": [
+                1
+              ],
+              "m-flag": false,
+              "metric-type": 0,
+              "priority": 100,
+              "scope": {
+                "domain": "100",
+                "protocol": "isis-l2"
+              }
+            },
+            "metric": "igp",
+            "scope": "isis-l2",
+            "usable": true
+          }
+        ],
+        "sr-mpls": {
+          "nodes-with-sid": 13,
+          "participating-nodes": 13,
+          "usable-links": 22
+        },
+        "srv6": {
+          "nodes-with-sid": 13,
+          "participating-nodes": 13,
+          "usable-links": 22
+        }
+      },
+      {
+        "id": 129,
+        "native-metric": "delay",
+        "scopes": [
+          {
+            "fad": {
+              "advertised-by": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+              "m-flag": false,
+              "metric-type": 1,
+              "priority": 100,
+              "scope": {
+                "area": "49.0001",
+                "domain": "100",
+                "protocol": "isis-l1"
+              }
+            },
+            "metric": "delay",
+            "scope": "isis-l1:49.0001",
+            "usable": true
+          },
+          {
+            "fad": {
+              "advertised-by": "ASN:64500/BGPLS:100/IGP:0000.0000.0009",
+              "m-flag": false,
+              "metric-type": 1,
+              "priority": 100,
+              "scope": {
+                "area": "49.0002",
+                "domain": "100",
+                "protocol": "isis-l1"
+              }
+            },
+            "metric": "delay",
+            "scope": "isis-l1:49.0002",
+            "usable": true
+          },
+          {
+            "fad": {
+              "advertised-by": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+              "m-flag": false,
+              "metric-type": 1,
+              "priority": 100,
+              "scope": {
+                "domain": "100",
+                "protocol": "isis-l2"
+              }
+            },
+            "metric": "delay",
+            "scope": "isis-l2",
+            "usable": true
+          }
+        ],
+        "sr-mpls": {
+          "nodes-with-sid": 13,
+          "participating-nodes": 13,
+          "usable-links": 24
+        },
+        "srv6": {
+          "nodes-with-sid": 13,
+          "participating-nodes": 13,
+          "usable-links": 24
+        }
+      }
+    ],
+    "domain": "100",
+    "link-metrics": {
+      "delay": true,
+      "te": true
+    },
+    "version": 204
+  },
+  "method": "get",
+  "name": "domain-algorithms",
+  "path": "/api/path-computation/domains/100/algorithms",
+  "status": 200
+}

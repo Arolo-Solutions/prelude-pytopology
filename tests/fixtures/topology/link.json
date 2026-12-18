@@ -1,0 +1,90 @@
+{
+	"key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001->ASN:64500/BGPLS:100/IGP:0000.0000.0002[1:1/IPv4/isis-l2]",
+	"safe-id": "ASN_64500_BGPLS_100_IGP_0000_0000_0001-_ASN_64500_BGPLS_100_IGP_0000_0000_0002_1_1_IPv4_isis-l2_-ea5daac5",
+	"instance-id": 100,
+	"local-node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+	"remote-node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0002",
+	"link-local-id": 1,
+	"link-remote-id": 1,
+	"address-family": "IPv4",
+	"scope": "isis-l2",
+	"metric": {
+		"igp": 10,
+		"te": 10,
+		"delay": 500
+	},
+	"delay": {
+		"min": 500,
+		"max": 510,
+		"average": 510,
+		"jitter": 0
+	},
+	"bandwidth": 10000000,
+	"reservable-bandwidth": 10000000,
+	"unreserved-bandwidth": [
+		10000000,
+		10000000,
+		10000000,
+		10000000,
+		10000000,
+		10000000,
+		10000000,
+		10000000
+	],
+	"admin-group": 0,
+	"legacy-attributes": [
+		"igp-metric",
+		"admin-group",
+		"te-metric",
+		"min-delay",
+		"max-delay",
+		"average-delay",
+		"bandwidth",
+		"reservable-bandwidth",
+		"unreserved-bandwidth"
+	],
+	"sr-mpls": {
+		"adjacency-sids": [
+			{
+				"sid": 24100,
+				"protected": false,
+				"flags": {
+					"raw": 48,
+					"isis": {
+						"ipv6": false,
+						"backup": false,
+						"value": true,
+						"local": true,
+						"set": false,
+						"persistent": false
+					}
+				},
+				"weight": 0
+			}
+		]
+	},
+	"srlgs": [
+		100
+	],
+	"local-address": "198.19.0.2",
+	"remote-address": "198.19.0.3",
+	"link-type": 1,
+	"protocol-id": 2,
+	"source-peers": [
+		"static-import"
+	],
+	"last-update": "2026-01-01T00:00:00Z",
+	"asla": [
+		{
+			"sabm": "10000000",
+			"udabm": "",
+			"r-flag": false,
+			"s-flag": false,
+			"f-flag": false,
+			"x-flag": true,
+			"te-metric": 10,
+			"min-delay": 500,
+			"average-delay": 505
+		}
+	]
+}

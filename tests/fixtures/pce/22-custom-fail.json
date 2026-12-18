@@ -1,0 +1,39 @@
+{
+  "body": {
+    "code": "custom-algorithm-error",
+    "custom-algorithm": {
+      "duration-us": 848,
+      "name": "watched",
+      "parts-run": [
+        "atomic-path"
+      ],
+      "steps": 276,
+      "version": 1
+    },
+    "detail": "ctx.fail: no candidate within 1 hops",
+    "details": {
+      "code": "no-path",
+      "line": 15,
+      "message": "no candidate within 1 hops",
+      "part": "atomic-path",
+      "stack": [
+        "compute (atomic-path:15)"
+      ]
+    },
+    "instance": "/api/path-computation",
+    "logs": [
+      {
+        "message": "8 candidates",
+        "part": "atomic-path"
+      }
+    ],
+    "status": 422,
+    "title": "Custom algorithm error",
+    "type": "urn:gweb:problem:custom-algorithm-error",
+    "warnings": []
+  },
+  "method": "post",
+  "name": "custom-fail",
+  "path": "/api/path-computation",
+  "status": 422
+}

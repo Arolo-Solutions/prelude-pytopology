@@ -1,0 +1,133 @@
+{
+  "body": {
+    "algorithm": {
+      "id": 0,
+      "link-attributes": "legacy",
+      "native-metric": "igp"
+    },
+    "computation": "dynamic",
+    "computed-at": "2026-01-01T14:15:41.242401308Z",
+    "constraints": {
+      "applied": [
+        "exclude-any"
+      ],
+      "pruned-links": 0
+    },
+    "cost": {
+      "delay": 400,
+      "hops": 4,
+      "igp": 40,
+      "te": 40
+    },
+    "dataplane": "sr-mpls",
+    "destination": {
+      "domain": "100",
+      "name": "PE2",
+      "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+      "prefix": "198.51.100.8/32",
+      "router-id": "198.51.100.8"
+    },
+    "duration-us": 318,
+    "ecmp": {
+      "branches": 1,
+      "paths": []
+    },
+    "encoding": {
+      "adjacency-segments": 0,
+      "optimal": true,
+      "segments": 3
+    },
+    "metric": "igp",
+    "scopes-crossed": [
+      "isis-l1:49.0001",
+      "isis-l2"
+    ],
+    "segment-list": [
+      {
+        "algorithm": 0,
+        "domain": "100",
+        "from-hop": 0,
+        "name": "AG1",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0005",
+        "position": 0,
+        "sr-mpls": {
+          "index": 5,
+          "label": 16005
+        },
+        "to-hop": 1,
+        "type": "node"
+      },
+      {
+        "algorithm": 0,
+        "domain": "100",
+        "from-hop": 1,
+        "name": "P1",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+        "position": 1,
+        "sr-mpls": {
+          "index": 1,
+          "label": 16001
+        },
+        "to-hop": 2,
+        "type": "node"
+      },
+      {
+        "algorithm": 0,
+        "domain": "100",
+        "from-hop": 2,
+        "name": "PE2",
+        "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0008",
+        "position": 2,
+        "sr-mpls": {
+          "index": 8,
+          "label": 16008
+        },
+        "to-hop": 4,
+        "type": "node"
+      }
+    ],
+    "source": {
+      "domain": "100",
+      "name": "PE1",
+      "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0007",
+      "router-id": "198.51.100.7"
+    },
+    "status": "ok",
+    "topology": {
+      "domain": "100",
+      "domains": [
+        {
+          "domain": "100",
+          "version": 204
+        },
+        {
+          "domain": "200",
+          "version": 41
+        },
+        {
+          "domain": "300",
+          "version": 25
+        }
+      ],
+      "version": 204
+    },
+    "warnings": [],
+    "waypoints": [
+      {
+        "anchor": true,
+        "at-hop": 2,
+        "index": 0,
+        "node": {
+          "domain": "100",
+          "name": "P1",
+          "node-key": "ASN:64500/BGPLS:100/IGP:0000.0000.0001",
+          "router-id": "198.51.100.1"
+        }
+      }
+    ]
+  },
+  "method": "post",
+  "name": "srmpls-waypoint",
+  "path": "/api/path-computation",
+  "status": 200
+}

@@ -1,0 +1,23 @@
+{
+  "body": {
+    "code": "invalid-parameter",
+    "detail": "max-hops must be at least 1",
+    "details": {
+      "parameter": "max-hops"
+    },
+    "errors": [
+      {
+        "detail": "max-hops must be at least 1",
+        "pointer": "#/parameters/max-hops"
+      }
+    ],
+    "instance": "/api/path-computation",
+    "status": 400,
+    "title": "Invalid parameter",
+    "type": "urn:gweb:problem:invalid-parameter"
+  },
+  "method": "post",
+  "name": "custom-bad-param",
+  "path": "/api/path-computation",
+  "status": 400
+}
